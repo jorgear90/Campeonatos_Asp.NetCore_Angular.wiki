@@ -12,6 +12,7 @@
 •Módulo de inscripción de equipos (básico):
  - Crear equipos con nombre y logo.
  - Asignar jugadores a un equipo (sin validaciones avanzadas aún).
+
 • Usuarios no autenticados:
  - Ver listado básico de equipos y campeonatos.
 
