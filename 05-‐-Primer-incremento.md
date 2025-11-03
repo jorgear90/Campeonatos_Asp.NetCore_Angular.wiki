@@ -5,15 +5,15 @@
 **Objetivo: Tener un sistema mínimo, pero ya funcional.**
 
 •Módulo de login y registro
- o Registro de usuarios con RUT (o correo).
- o Login y recuperación de contraseña.
- o Roles básicos: jugador, entrenador, organizador.
+ - Registro de usuarios con RUT (o correo).
+ - Login y recuperación de contraseña.
+ - Roles básicos: jugador, entrenador, organizador.
 
 •Módulo de inscripción de equipos (básico):
- o Crear equipos con nombre y logo.
- o Asignar jugadores a un equipo (sin validaciones avanzadas aún).
+ - Crear equipos con nombre y logo.
+ - Asignar jugadores a un equipo (sin validaciones avanzadas aún).
 • Usuarios no autenticados:
- o Ver listado básico de equipos y campeonatos.
+ - Ver listado básico de equipos y campeonatos.
 
 **Requerimientos:**
 
