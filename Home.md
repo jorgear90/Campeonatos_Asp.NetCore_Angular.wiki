@@ -1,5 +1,5 @@
 
-Proyecto Campeonatos:
+**Proyecto Campeonatos:**
 
 Este proyecto busca digitalizar y automatizar la organización de campeonatos de fútbol amateur en Chile, reemplazando los métodos manuales por uno moderno y más eficiente. La aplicación facilita la comunicación entre jugadores, entrenadores, árbitros y público, notificando automáticamente cambios de horario o programación por correo electrónico.
 
