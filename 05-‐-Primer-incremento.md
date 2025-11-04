@@ -1,4 +1,4 @@
-**Primer incremento:**
+## **Primer incremento:**
  
 **Versión 1.0 – Base del sistema (MVP)**
 
