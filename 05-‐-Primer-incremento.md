@@ -16,7 +16,7 @@
 • Usuarios no autenticados:
  - Ver listado básico de equipos y campeonatos.
 
-**Requerimientos:**
+## **Requerimientos:**
 
 Módulo de login y registro:
 - REQ – 12: El usuario podrá registrarse ingresando sus datos en un formulario, sin embargo, si su rut ya está registrado, se le dará la opción de iniciar sesión con su nombre de usuario y clave. También debe tener la opción de solicitar el envió de su clave al correo. 
@@ -38,7 +38,7 @@ Modulo usuario no autentificado:
 - REQ – 28: El usuario deberá poder ver el listado de campeonatos.
 - REQ – 33: El usuario podrá ver los equipos existentes y filtrar por región o buscar por nombre. 
 
-**Diseño de la base de datos:**
+## **Diseño de la base de datos:**
 
 Entidades y atributos:
 
