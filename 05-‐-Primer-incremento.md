@@ -42,16 +42,14 @@ Modulo usuario no autentificado:
 
 Entidades y atributos:
 
-EntidadBase:
-- Id (int, PK)
-- Nombre (string)
-
 Usuario:
 - Id (int, PK)
 - Correo (string)
 - Contraseña (string)
 
-Roles: EntidadBase
+Roles
+- Id (int, PK)
+- Nombre (string)
 - Descripcion (string)
 
 UsuariosRoles:
@@ -59,12 +57,16 @@ UsuariosRoles:
 - UsuarioID (int, FK → Usuario.Id)
 - RolesID (int, FK → Roles.Id)
 
-Equipo: EntidadBase
+Equipo
+- Id (int, PK)
+- Nombre (string)
 - RutaLogo (string)
 - ComunaID (int, FK → Comuna.Id)
 - UsuarioID (int, FK → Usuario.Id)
 
-Jugador: EntidadBase
+Jugador
+- Id (int, PK)
+- Nombre (string)
 - Rut (string)
 - RutaCopiaDocumento (string)
 - Apellido (string)
@@ -73,13 +75,19 @@ Jugador: EntidadBase
 - NumeroTelefono (string)
 - UsuarioID (int, FK → Usuario.Id)
 
-Campeonato: EntidadBase
+Campeonato
+- Id (int, PK)
+- Nombre (string)
 - ComunaID (int, FK →  Comuna.Id)
 - FechaInicio (DateOnly)
 - FechaTermino (DateOnly)
 
-Region: EntidadBase
+Region
+- Id (int, PK)
+- Nombre (string)
 
-Comuna: EntidadBase
+Comuna
+- Id (int, PK)
+- Nombre (string)
 - RegionID (int, FK → Region.Id)
 
